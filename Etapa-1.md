@@ -1,4 +1,3 @@
-## Etapa 1
 Documento:  
 [Proyecto1_etapa1.pdf](https://github.com/Batman-exe/ProyectoBI/files/9826556/Proyecto1_etapa1.pdf)
 
